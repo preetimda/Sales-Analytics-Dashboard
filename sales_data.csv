@@ -1,0 +1,1001 @@
+Order Date,Region,State,Category,Sub-Category,Sales,Profit,Quantity
+2022-01-01,East,Maharashtra,Office Supplies,Paper,3811,2619,5
+2022-01-02,West,Karnataka,Technology,Accessories,22932,1033,8
+2022-01-03,North,Delhi,Office Supplies,Binders,34255,3560,6
+2022-01-04,East,Delhi,Office Supplies,Accessories,3821,-54,5
+2022-01-05,East,Delhi,Furniture,Tables,16312,-3093,9
+2022-01-06,West,Delhi,Furniture,Accessories,37883,-1510,2
+2022-01-07,North,Tamil Nadu,Office Supplies,Chairs,48780,13919,1
+2022-01-08,North,Delhi,Furniture,Tables,13646,-827,8
+2022-01-09,East,Tamil Nadu,Technology,Paper,14154,6065,3
+2022-01-10,South,Tamil Nadu,Technology,Tables,36320,12677,7
+2022-01-11,East,Delhi,Furniture,Binders,1226,-231,8
+2022-01-12,East,Delhi,Technology,Phones,4260,-204,6
+2022-01-13,East,Maharashtra,Furniture,Paper,22690,8046,9
+2022-01-14,East,Karnataka,Office Supplies,Tables,2375,9211,7
+2022-01-15,West,Delhi,Office Supplies,Paper,23877,14356,5
+2022-01-16,North,Maharashtra,Technology,Paper,47237,-3,8
+2022-01-17,West,Maharashtra,Furniture,Paper,4533,12376,2
+2022-01-18,West,Karnataka,Furniture,Phones,38711,3112,7
+2022-01-19,West,Tamil Nadu,Technology,Accessories,17873,287,4
+2022-01-20,East,Delhi,Office Supplies,Paper,4244,5578,9
+2022-01-21,South,Karnataka,Technology,Chairs,25495,13624,1
+2022-01-22,North,Delhi,Office Supplies,Binders,17477,12860,7
+2022-01-23,South,Maharashtra,Furniture,Phones,32902,1426,6
+2022-01-24,West,Maharashtra,Office Supplies,Tables,35042,6599,8
+2022-01-25,West,Tamil Nadu,Technology,Phones,11151,-4611,5
+2022-01-26,South,Maharashtra,Furniture,Tables,34203,-4001,1
+2022-01-27,South,Maharashtra,Technology,Phones,13895,7812,1
+2022-01-28,South,Karnataka,Technology,Tables,30308,10599,9
+2022-01-29,West,Delhi,Office Supplies,Paper,37076,-3145,6
+2022-01-30,West,Delhi,Technology,Accessories,17215,3125,5
+2022-01-31,North,Karnataka,Office Supplies,Tables,44909,8794,1
+2022-02-01,North,Tamil Nadu,Furniture,Tables,24806,-2237,6
+2022-02-02,West,Delhi,Office Supplies,Chairs,19586,-14,6
+2022-02-03,South,Maharashtra,Furniture,Tables,14876,-3519,3
+2022-02-04,South,Delhi,Office Supplies,Chairs,6389,-1269,8
+2022-02-05,North,Maharashtra,Technology,Binders,38322,11835,1
+2022-02-06,West,Tamil Nadu,Office Supplies,Paper,37136,14477,1
+2022-02-07,North,Karnataka,Office Supplies,Chairs,21084,12266,6
+2022-02-08,North,Delhi,Furniture,Accessories,49853,5758,1
+2022-02-09,East,Karnataka,Technology,Paper,35110,14661,6
+2022-02-10,East,Delhi,Office Supplies,Chairs,10558,11311,1
+2022-02-11,East,Maharashtra,Technology,Paper,9601,3566,6
+2022-02-12,South,Karnataka,Office Supplies,Paper,12997,6889,3
+2022-02-13,West,Delhi,Office Supplies,Paper,5158,6254,8
+2022-02-14,West,Maharashtra,Technology,Binders,11881,6442,6
+2022-02-15,West,Karnataka,Office Supplies,Accessories,40812,8521,1
+2022-02-16,West,Karnataka,Technology,Phones,40986,-441,5
+2022-02-17,East,Delhi,Office Supplies,Phones,47119,11199,8
+2022-02-18,South,Delhi,Furniture,Chairs,17654,2291,3
+2022-02-19,South,Delhi,Technology,Paper,20039,3160,6
+2022-02-20,East,Maharashtra,Office Supplies,Chairs,12277,-4888,5
+2022-02-21,South,Delhi,Office Supplies,Binders,34896,14581,6
+2022-02-22,East,Karnataka,Furniture,Binders,30873,10924,1
+2022-02-23,West,Karnataka,Technology,Tables,33654,11523,7
+2022-02-24,East,Delhi,Office Supplies,Binders,6531,-3576,9
+2022-02-25,West,Delhi,Furniture,Tables,28497,14333,2
+2022-02-26,West,Tamil Nadu,Office Supplies,Accessories,6939,14552,5
+2022-02-27,North,Karnataka,Technology,Chairs,23285,5808,4
+2022-02-28,East,Maharashtra,Office Supplies,Accessories,13892,1043,6
+2022-03-01,North,Tamil Nadu,Office Supplies,Binders,29169,1989,6
+2022-03-02,East,Delhi,Office Supplies,Accessories,29439,1261,2
+2022-03-03,East,Delhi,Office Supplies,Accessories,2782,-4113,2
+2022-03-04,North,Karnataka,Furniture,Accessories,35124,14488,4
+2022-03-05,North,Delhi,Furniture,Binders,48938,11433,1
+2022-03-06,East,Maharashtra,Technology,Paper,24864,14944,9
+2022-03-07,South,Karnataka,Furniture,Accessories,2498,11402,7
+2022-03-08,West,Delhi,Furniture,Tables,32205,7253,7
+2022-03-09,North,Karnataka,Technology,Binders,38744,13990,3
+2022-03-10,West,Delhi,Furniture,Accessories,9928,2846,3
+2022-03-11,South,Delhi,Furniture,Paper,37937,1432,1
+2022-03-12,South,Delhi,Technology,Binders,12836,8452,3
+2022-03-13,South,Maharashtra,Technology,Phones,9842,8395,3
+2022-03-14,North,Maharashtra,Technology,Paper,40332,-1235,4
+2022-03-15,South,Karnataka,Office Supplies,Tables,7946,13822,4
+2022-03-16,North,Delhi,Office Supplies,Accessories,38892,10950,3
+2022-03-17,South,Delhi,Technology,Phones,7961,7502,8
+2022-03-18,West,Maharashtra,Technology,Phones,35087,4741,8
+2022-03-19,West,Delhi,Technology,Binders,11016,941,1
+2022-03-20,East,Maharashtra,Office Supplies,Phones,14249,-145,7
+2022-03-21,West,Delhi,Office Supplies,Tables,18014,10166,2
+2022-03-22,East,Karnataka,Furniture,Tables,35926,14145,1
+2022-03-23,West,Delhi,Furniture,Chairs,36768,788,3
+2022-03-24,North,Delhi,Technology,Tables,25450,-4799,4
+2022-03-25,West,Tamil Nadu,Office Supplies,Paper,35388,5561,6
+2022-03-26,East,Maharashtra,Office Supplies,Phones,37288,11901,5
+2022-03-27,East,Delhi,Office Supplies,Tables,10713,2737,4
+2022-03-28,South,Delhi,Technology,Binders,36527,-3012,8
+2022-03-29,North,Tamil Nadu,Furniture,Chairs,28511,10441,4
+2022-03-30,West,Tamil Nadu,Technology,Phones,43349,6737,2
+2022-03-31,South,Maharashtra,Furniture,Chairs,35091,9256,3
+2022-04-01,West,Tamil Nadu,Furniture,Phones,18358,2162,6
+2022-04-02,West,Karnataka,Technology,Binders,19126,8065,8
+2022-04-03,South,Tamil Nadu,Furniture,Chairs,13967,9114,8
+2022-04-04,South,Karnataka,Furniture,Accessories,40258,3399,9
+2022-04-05,South,Maharashtra,Office Supplies,Paper,3634,633,7
+2022-04-06,South,Maharashtra,Furniture,Paper,17243,755,2
+2022-04-07,South,Maharashtra,Technology,Phones,15934,5825,8
+2022-04-08,West,Maharashtra,Technology,Accessories,48275,-883,7
+2022-04-09,South,Maharashtra,Furniture,Chairs,10733,-3482,8
+2022-04-10,North,Karnataka,Office Supplies,Accessories,49646,11346,3
+2022-04-11,East,Karnataka,Office Supplies,Accessories,1641,-2400,7
+2022-04-12,South,Maharashtra,Furniture,Chairs,18519,8237,9
+2022-04-13,South,Tamil Nadu,Furniture,Binders,20884,13579,3
+2022-04-14,West,Delhi,Technology,Accessories,43403,-1446,6
+2022-04-15,South,Maharashtra,Furniture,Accessories,46234,11193,2
+2022-04-16,South,Tamil Nadu,Office Supplies,Binders,36629,14233,2
+2022-04-17,South,Delhi,Furniture,Accessories,23467,10253,5
+2022-04-18,West,Maharashtra,Technology,Accessories,41103,11194,5
+2022-04-19,South,Maharashtra,Technology,Accessories,11672,-3258,7
+2022-04-20,East,Karnataka,Technology,Paper,16890,-3694,2
+2022-04-21,West,Delhi,Technology,Tables,3767,-1151,7
+2022-04-22,East,Delhi,Technology,Binders,39832,7360,5
+2022-04-23,West,Tamil Nadu,Furniture,Accessories,26667,7768,6
+2022-04-24,South,Karnataka,Furniture,Paper,21812,8032,8
+2022-04-25,East,Karnataka,Furniture,Binders,28340,-805,4
+2022-04-26,West,Karnataka,Furniture,Phones,19490,13939,7
+2022-04-27,North,Karnataka,Technology,Phones,44679,13689,6
+2022-04-28,South,Delhi,Office Supplies,Accessories,6406,2619,2
+2022-04-29,West,Delhi,Furniture,Paper,49296,4280,8
+2022-04-30,North,Maharashtra,Office Supplies,Paper,40879,-2358,9
+2022-05-01,West,Maharashtra,Furniture,Binders,17797,4369,5
+2022-05-02,North,Karnataka,Furniture,Binders,2511,9296,4
+2022-05-03,South,Karnataka,Office Supplies,Paper,44514,10438,6
+2022-05-04,East,Karnataka,Technology,Binders,47058,10674,8
+2022-05-05,North,Maharashtra,Furniture,Paper,12238,-243,3
+2022-05-06,West,Tamil Nadu,Furniture,Tables,29297,-2006,1
+2022-05-07,South,Tamil Nadu,Furniture,Paper,47998,10226,4
+2022-05-08,North,Maharashtra,Office Supplies,Phones,11620,-3729,4
+2022-05-09,West,Maharashtra,Technology,Binders,9267,-3187,1
+2022-05-10,West,Maharashtra,Office Supplies,Paper,23352,13845,9
+2022-05-11,West,Maharashtra,Office Supplies,Paper,14203,3475,3
+2022-05-12,North,Maharashtra,Technology,Binders,1429,-604,5
+2022-05-13,North,Maharashtra,Office Supplies,Tables,12451,4283,6
+2022-05-14,North,Karnataka,Technology,Tables,26539,8318,8
+2022-05-15,East,Karnataka,Furniture,Binders,49113,12200,6
+2022-05-16,North,Karnataka,Technology,Chairs,30004,-4918,3
+2022-05-17,North,Karnataka,Furniture,Binders,17938,-3080,6
+2022-05-18,North,Maharashtra,Office Supplies,Binders,49015,2817,1
+2022-05-19,East,Tamil Nadu,Office Supplies,Tables,6244,6683,4
+2022-05-20,North,Delhi,Furniture,Tables,18784,6336,6
+2022-05-21,West,Maharashtra,Office Supplies,Binders,42917,10596,7
+2022-05-22,North,Delhi,Technology,Binders,40248,-2907,3
+2022-05-23,West,Tamil Nadu,Furniture,Binders,7569,7905,9
+2022-05-24,West,Karnataka,Office Supplies,Tables,42859,3367,7
+2022-05-25,West,Tamil Nadu,Furniture,Binders,20299,285,1
+2022-05-26,East,Maharashtra,Technology,Binders,33710,5896,2
+2022-05-27,East,Karnataka,Technology,Accessories,28726,-63,1
+2022-05-28,East,Maharashtra,Office Supplies,Chairs,5152,11753,9
+2022-05-29,North,Karnataka,Technology,Phones,24823,13202,9
+2022-05-30,West,Delhi,Furniture,Chairs,42638,13485,7
+2022-05-31,East,Delhi,Technology,Accessories,8097,7977,3
+2022-06-01,East,Delhi,Furniture,Phones,47593,14874,5
+2022-06-02,North,Tamil Nadu,Furniture,Binders,37726,13163,4
+2022-06-03,East,Maharashtra,Technology,Accessories,7091,2674,7
+2022-06-04,North,Tamil Nadu,Office Supplies,Binders,49614,12748,9
+2022-06-05,South,Delhi,Technology,Tables,26333,-1324,2
+2022-06-06,East,Maharashtra,Furniture,Paper,12326,-2574,8
+2022-06-07,South,Delhi,Furniture,Accessories,26917,-2038,9
+2022-06-08,North,Tamil Nadu,Technology,Tables,19193,-4141,9
+2022-06-09,West,Tamil Nadu,Office Supplies,Accessories,14638,7048,7
+2022-06-10,East,Tamil Nadu,Office Supplies,Accessories,2669,-862,9
+2022-06-11,North,Delhi,Furniture,Tables,19056,-2576,9
+2022-06-12,West,Maharashtra,Furniture,Phones,22552,5409,3
+2022-06-13,West,Maharashtra,Office Supplies,Chairs,6813,-983,4
+2022-06-14,South,Delhi,Technology,Binders,8815,5451,2
+2022-06-15,North,Maharashtra,Furniture,Accessories,8536,5278,3
+2022-06-16,West,Delhi,Furniture,Binders,32278,5996,5
+2022-06-17,East,Maharashtra,Office Supplies,Paper,28234,-3866,5
+2022-06-18,East,Karnataka,Technology,Tables,23673,119,6
+2022-06-19,South,Karnataka,Office Supplies,Binders,30903,694,7
+2022-06-20,West,Tamil Nadu,Technology,Tables,1285,-836,7
+2022-06-21,North,Karnataka,Technology,Binders,6639,13730,1
+2022-06-22,East,Karnataka,Technology,Chairs,6844,39,2
+2022-06-23,West,Karnataka,Furniture,Chairs,19300,9631,9
+2022-06-24,West,Delhi,Office Supplies,Chairs,25872,5442,2
+2022-06-25,South,Karnataka,Office Supplies,Chairs,21038,3252,6
+2022-06-26,East,Karnataka,Technology,Chairs,15473,12721,1
+2022-06-27,East,Tamil Nadu,Furniture,Chairs,6119,12568,3
+2022-06-28,North,Karnataka,Furniture,Tables,35204,-3449,2
+2022-06-29,East,Karnataka,Office Supplies,Accessories,37075,7625,3
+2022-06-30,North,Maharashtra,Furniture,Binders,40419,-3371,5
+2022-07-01,East,Tamil Nadu,Furniture,Chairs,42761,12910,6
+2022-07-02,South,Tamil Nadu,Technology,Tables,45623,-3639,9
+2022-07-03,East,Tamil Nadu,Furniture,Tables,28216,-630,4
+2022-07-04,North,Tamil Nadu,Technology,Tables,3736,283,7
+2022-07-05,North,Tamil Nadu,Office Supplies,Accessories,16348,2610,6
+2022-07-06,South,Tamil Nadu,Furniture,Binders,2852,5558,2
+2022-07-07,East,Delhi,Office Supplies,Accessories,2432,9924,8
+2022-07-08,East,Karnataka,Office Supplies,Phones,11413,9839,7
+2022-07-09,South,Tamil Nadu,Furniture,Tables,9056,6949,7
+2022-07-10,East,Karnataka,Furniture,Phones,21800,5626,8
+2022-07-11,East,Karnataka,Office Supplies,Paper,5998,-3007,1
+2022-07-12,North,Delhi,Furniture,Chairs,11082,-4131,1
+2022-07-13,East,Tamil Nadu,Technology,Chairs,47133,-3986,8
+2022-07-14,East,Maharashtra,Technology,Accessories,10069,5103,4
+2022-07-15,South,Delhi,Furniture,Binders,5357,11986,5
+2022-07-16,South,Maharashtra,Office Supplies,Phones,840,7013,8
+2022-07-17,West,Karnataka,Furniture,Binders,44449,-4310,5
+2022-07-18,North,Karnataka,Furniture,Accessories,17266,11873,4
+2022-07-19,East,Delhi,Office Supplies,Chairs,26632,5748,6
+2022-07-20,East,Delhi,Office Supplies,Binders,8991,3024,5
+2022-07-21,West,Maharashtra,Technology,Binders,638,11678,7
+2022-07-22,East,Tamil Nadu,Office Supplies,Chairs,858,488,7
+2022-07-23,North,Maharashtra,Technology,Phones,10214,6035,4
+2022-07-24,West,Delhi,Office Supplies,Chairs,20340,14296,5
+2022-07-25,North,Maharashtra,Furniture,Binders,34895,13257,3
+2022-07-26,West,Delhi,Technology,Phones,31154,7855,4
+2022-07-27,West,Maharashtra,Technology,Phones,26379,14642,4
+2022-07-28,South,Delhi,Technology,Chairs,16496,-2183,3
+2022-07-29,North,Delhi,Furniture,Binders,38272,-542,5
+2022-07-30,East,Delhi,Furniture,Accessories,27262,307,5
+2022-07-31,East,Tamil Nadu,Furniture,Binders,13783,3933,7
+2022-08-01,North,Maharashtra,Furniture,Tables,39920,13425,4
+2022-08-02,East,Maharashtra,Furniture,Paper,20054,12063,4
+2022-08-03,East,Maharashtra,Technology,Accessories,20719,5659,9
+2022-08-04,North,Delhi,Furniture,Phones,35419,738,6
+2022-08-05,West,Maharashtra,Technology,Accessories,9929,668,4
+2022-08-06,North,Maharashtra,Furniture,Phones,47340,9427,2
+2022-08-07,West,Delhi,Office Supplies,Phones,45195,2697,6
+2022-08-08,East,Karnataka,Technology,Accessories,40173,11446,2
+2022-08-09,East,Delhi,Office Supplies,Phones,19718,2829,5
+2022-08-10,East,Maharashtra,Technology,Phones,12952,5751,6
+2022-08-11,South,Delhi,Office Supplies,Tables,49480,8450,4
+2022-08-12,West,Karnataka,Furniture,Binders,19451,2352,3
+2022-08-13,South,Delhi,Furniture,Binders,1807,8516,7
+2022-08-14,South,Maharashtra,Furniture,Paper,15352,3326,2
+2022-08-15,North,Karnataka,Technology,Paper,25732,-1356,6
+2022-08-16,South,Tamil Nadu,Office Supplies,Tables,35928,3003,4
+2022-08-17,North,Maharashtra,Furniture,Paper,43671,-1722,6
+2022-08-18,North,Karnataka,Office Supplies,Accessories,26985,2296,4
+2022-08-19,South,Karnataka,Office Supplies,Chairs,10738,-1926,4
+2022-08-20,West,Tamil Nadu,Furniture,Chairs,39475,8261,4
+2022-08-21,West,Delhi,Furniture,Chairs,1640,6173,9
+2022-08-22,West,Delhi,Office Supplies,Tables,25342,3312,7
+2022-08-23,West,Maharashtra,Furniture,Tables,26921,-3363,3
+2022-08-24,West,Tamil Nadu,Furniture,Phones,2208,8652,3
+2022-08-25,South,Delhi,Furniture,Chairs,4130,103,6
+2022-08-26,South,Tamil Nadu,Technology,Accessories,20095,12028,6
+2022-08-27,East,Delhi,Office Supplies,Paper,10985,-2968,4
+2022-08-28,West,Karnataka,Office Supplies,Accessories,28808,-2239,9
+2022-08-29,South,Delhi,Technology,Paper,45289,10195,4
+2022-08-30,East,Tamil Nadu,Office Supplies,Chairs,26586,13452,9
+2022-08-31,West,Karnataka,Furniture,Chairs,17359,11625,4
+2022-09-01,North,Karnataka,Office Supplies,Chairs,8184,-2332,2
+2022-09-02,East,Karnataka,Furniture,Tables,26052,9638,2
+2022-09-03,South,Tamil Nadu,Technology,Paper,1707,10954,5
+2022-09-04,North,Maharashtra,Furniture,Tables,46599,12186,4
+2022-09-05,North,Maharashtra,Office Supplies,Tables,2460,7356,7
+2022-09-06,North,Maharashtra,Office Supplies,Binders,1057,-4805,5
+2022-09-07,East,Tamil Nadu,Office Supplies,Accessories,30189,-2813,6
+2022-09-08,South,Karnataka,Technology,Accessories,49151,6707,4
+2022-09-09,North,Maharashtra,Technology,Phones,14393,-2670,2
+2022-09-10,West,Tamil Nadu,Office Supplies,Tables,32772,-1394,9
+2022-09-11,North,Maharashtra,Furniture,Paper,1382,-4940,7
+2022-09-12,North,Delhi,Technology,Binders,38029,9387,4
+2022-09-13,East,Maharashtra,Office Supplies,Binders,39135,-1073,3
+2022-09-14,East,Maharashtra,Office Supplies,Accessories,30035,1296,3
+2022-09-15,South,Karnataka,Technology,Tables,13369,8622,9
+2022-09-16,West,Tamil Nadu,Technology,Phones,7666,9125,5
+2022-09-17,East,Karnataka,Technology,Tables,13482,-2409,3
+2022-09-18,North,Karnataka,Furniture,Chairs,41197,7127,5
+2022-09-19,South,Karnataka,Furniture,Tables,38615,10748,2
+2022-09-20,North,Karnataka,Office Supplies,Chairs,7769,1121,4
+2022-09-21,North,Karnataka,Technology,Chairs,28564,-3800,2
+2022-09-22,East,Maharashtra,Furniture,Phones,14027,10721,2
+2022-09-23,South,Karnataka,Technology,Paper,2954,14238,8
+2022-09-24,West,Karnataka,Office Supplies,Accessories,21378,6087,1
+2022-09-25,West,Tamil Nadu,Furniture,Tables,13491,1972,7
+2022-09-26,East,Delhi,Furniture,Chairs,3308,-4864,5
+2022-09-27,East,Maharashtra,Furniture,Tables,39910,12413,8
+2022-09-28,South,Maharashtra,Office Supplies,Paper,37093,10346,1
+2022-09-29,West,Maharashtra,Technology,Accessories,36804,13978,7
+2022-09-30,West,Karnataka,Furniture,Paper,30886,-4339,5
+2022-10-01,West,Karnataka,Office Supplies,Accessories,48577,-2528,4
+2022-10-02,North,Karnataka,Technology,Binders,4302,-4914,7
+2022-10-03,West,Tamil Nadu,Office Supplies,Accessories,29253,5704,2
+2022-10-04,North,Delhi,Technology,Phones,21583,1219,1
+2022-10-05,South,Karnataka,Office Supplies,Paper,18854,11322,1
+2022-10-06,North,Delhi,Technology,Chairs,22690,9749,1
+2022-10-07,South,Tamil Nadu,Furniture,Binders,6642,1968,5
+2022-10-08,West,Maharashtra,Technology,Phones,28898,14157,7
+2022-10-09,West,Karnataka,Office Supplies,Tables,42362,8596,2
+2022-10-10,South,Delhi,Office Supplies,Paper,33632,-3300,8
+2022-10-11,East,Delhi,Technology,Chairs,20003,-2300,4
+2022-10-12,South,Karnataka,Furniture,Accessories,48956,6821,3
+2022-10-13,East,Maharashtra,Furniture,Chairs,35131,13031,8
+2022-10-14,North,Maharashtra,Technology,Tables,16999,520,2
+2022-10-15,North,Maharashtra,Technology,Binders,40352,6510,3
+2022-10-16,North,Tamil Nadu,Office Supplies,Binders,8516,-1313,3
+2022-10-17,West,Delhi,Furniture,Paper,2884,11980,1
+2022-10-18,North,Delhi,Technology,Binders,15572,3837,6
+2022-10-19,East,Delhi,Furniture,Paper,37203,9955,2
+2022-10-20,North,Tamil Nadu,Technology,Paper,46395,6281,1
+2022-10-21,South,Delhi,Technology,Paper,14982,8917,2
+2022-10-22,South,Tamil Nadu,Furniture,Accessories,41010,-243,6
+2022-10-23,West,Maharashtra,Technology,Phones,49433,8045,4
+2022-10-24,South,Karnataka,Technology,Paper,22326,3912,6
+2022-10-25,East,Delhi,Office Supplies,Paper,2990,-267,9
+2022-10-26,North,Delhi,Technology,Phones,46592,2081,8
+2022-10-27,West,Maharashtra,Technology,Chairs,26018,3690,1
+2022-10-28,North,Karnataka,Technology,Paper,24545,-3327,8
+2022-10-29,North,Tamil Nadu,Office Supplies,Accessories,27410,9318,9
+2022-10-30,East,Karnataka,Furniture,Binders,25066,6171,6
+2022-10-31,South,Maharashtra,Office Supplies,Binders,34405,8545,5
+2022-11-01,South,Maharashtra,Office Supplies,Tables,27603,6803,6
+2022-11-02,North,Karnataka,Furniture,Tables,36688,-2706,6
+2022-11-03,West,Tamil Nadu,Office Supplies,Binders,6345,-1370,9
+2022-11-04,South,Tamil Nadu,Furniture,Binders,21662,10093,4
+2022-11-05,West,Delhi,Office Supplies,Accessories,37174,11530,2
+2022-11-06,South,Tamil Nadu,Furniture,Phones,19837,9453,9
+2022-11-07,West,Karnataka,Technology,Tables,22813,7174,2
+2022-11-08,East,Maharashtra,Office Supplies,Phones,27443,-1547,9
+2022-11-09,West,Delhi,Office Supplies,Accessories,12913,-493,2
+2022-11-10,East,Delhi,Office Supplies,Binders,776,5602,8
+2022-11-11,East,Maharashtra,Office Supplies,Paper,18111,628,9
+2022-11-12,West,Tamil Nadu,Technology,Phones,39605,3328,9
+2022-11-13,East,Maharashtra,Office Supplies,Binders,12444,10534,9
+2022-11-14,North,Tamil Nadu,Technology,Binders,16406,14744,2
+2022-11-15,East,Maharashtra,Technology,Chairs,21036,14389,4
+2022-11-16,South,Karnataka,Technology,Phones,28310,-1448,7
+2022-11-17,West,Tamil Nadu,Technology,Paper,12806,11402,2
+2022-11-18,North,Karnataka,Furniture,Phones,11003,-2758,1
+2022-11-19,West,Delhi,Furniture,Binders,19725,9665,3
+2022-11-20,South,Maharashtra,Office Supplies,Paper,37476,97,4
+2022-11-21,South,Delhi,Furniture,Accessories,12090,3640,8
+2022-11-22,South,Delhi,Furniture,Chairs,11386,-3052,6
+2022-11-23,East,Delhi,Office Supplies,Binders,13366,618,2
+2022-11-24,East,Delhi,Office Supplies,Tables,1588,-764,9
+2022-11-25,West,Maharashtra,Office Supplies,Tables,3863,-3080,2
+2022-11-26,West,Delhi,Furniture,Chairs,33292,6169,5
+2022-11-27,North,Maharashtra,Furniture,Accessories,10264,-812,4
+2022-11-28,North,Maharashtra,Office Supplies,Binders,21120,7207,7
+2022-11-29,West,Karnataka,Technology,Phones,43227,-4762,8
+2022-11-30,East,Tamil Nadu,Office Supplies,Chairs,13435,-4796,5
+2022-12-01,South,Tamil Nadu,Technology,Accessories,8568,5799,5
+2022-12-02,West,Maharashtra,Technology,Phones,7795,552,2
+2022-12-03,North,Karnataka,Office Supplies,Tables,41660,-73,8
+2022-12-04,East,Maharashtra,Office Supplies,Tables,11890,6164,2
+2022-12-05,West,Maharashtra,Office Supplies,Phones,41716,-610,6
+2022-12-06,West,Maharashtra,Furniture,Chairs,20631,14071,8
+2022-12-07,East,Karnataka,Technology,Tables,29718,10641,6
+2022-12-08,West,Tamil Nadu,Furniture,Binders,10933,1160,4
+2022-12-09,East,Karnataka,Furniture,Paper,15538,10810,4
+2022-12-10,South,Delhi,Office Supplies,Phones,28682,126,6
+2022-12-11,East,Karnataka,Furniture,Phones,12028,-4184,4
+2022-12-12,East,Karnataka,Office Supplies,Tables,21781,8414,8
+2022-12-13,East,Karnataka,Technology,Chairs,49011,-4808,9
+2022-12-14,West,Karnataka,Office Supplies,Binders,9105,13160,1
+2022-12-15,West,Tamil Nadu,Furniture,Chairs,35282,-1355,4
+2022-12-16,East,Delhi,Furniture,Accessories,1881,7816,4
+2022-12-17,West,Tamil Nadu,Office Supplies,Accessories,1598,1314,2
+2022-12-18,North,Tamil Nadu,Office Supplies,Paper,20310,13172,6
+2022-12-19,North,Karnataka,Furniture,Tables,24822,2374,3
+2022-12-20,West,Maharashtra,Technology,Tables,42369,-1300,7
+2022-12-21,West,Maharashtra,Technology,Tables,33455,5655,5
+2022-12-22,East,Tamil Nadu,Office Supplies,Paper,45216,10129,4
+2022-12-23,South,Tamil Nadu,Technology,Accessories,10707,4359,5
+2022-12-24,West,Karnataka,Furniture,Chairs,22293,-1107,8
+2022-12-25,North,Tamil Nadu,Office Supplies,Paper,2592,1811,3
+2022-12-26,East,Karnataka,Furniture,Paper,28720,4288,7
+2022-12-27,West,Maharashtra,Furniture,Chairs,19014,14063,6
+2022-12-28,North,Maharashtra,Technology,Tables,38510,-4496,1
+2022-12-29,North,Delhi,Office Supplies,Binders,9049,4813,7
+2022-12-30,South,Maharashtra,Office Supplies,Chairs,22531,9671,7
+2022-12-31,East,Tamil Nadu,Technology,Accessories,5685,5738,1
+2023-01-01,East,Maharashtra,Furniture,Phones,15771,6186,9
+2023-01-02,South,Karnataka,Furniture,Phones,6276,1773,6
+2023-01-03,South,Maharashtra,Furniture,Paper,12949,-1184,2
+2023-01-04,East,Delhi,Furniture,Phones,24797,-4283,5
+2023-01-05,East,Maharashtra,Office Supplies,Binders,41091,6676,4
+2023-01-06,West,Karnataka,Office Supplies,Tables,16217,-566,7
+2023-01-07,West,Karnataka,Technology,Accessories,40623,12042,8
+2023-01-08,South,Tamil Nadu,Technology,Binders,39733,57,1
+2023-01-09,West,Maharashtra,Office Supplies,Accessories,46005,-6,5
+2023-01-10,North,Karnataka,Office Supplies,Accessories,46592,-766,3
+2023-01-11,West,Delhi,Furniture,Tables,10850,-1236,1
+2023-01-12,West,Tamil Nadu,Furniture,Paper,31122,6181,3
+2023-01-13,North,Delhi,Technology,Phones,35823,-363,6
+2023-01-14,South,Maharashtra,Office Supplies,Tables,3451,-2896,7
+2023-01-15,North,Maharashtra,Technology,Binders,18122,4447,8
+2023-01-16,West,Maharashtra,Office Supplies,Paper,5227,5674,4
+2023-01-17,South,Tamil Nadu,Furniture,Binders,38954,13991,3
+2023-01-18,West,Karnataka,Technology,Paper,36969,3385,5
+2023-01-19,North,Tamil Nadu,Technology,Binders,36048,6999,9
+2023-01-20,North,Delhi,Office Supplies,Tables,24282,-1281,6
+2023-01-21,West,Tamil Nadu,Furniture,Paper,28954,-2419,9
+2023-01-22,East,Delhi,Technology,Paper,2868,13949,6
+2023-01-23,East,Tamil Nadu,Furniture,Accessories,16092,-2237,2
+2023-01-24,North,Karnataka,Technology,Accessories,22673,991,5
+2023-01-25,North,Delhi,Furniture,Chairs,33704,5531,9
+2023-01-26,East,Maharashtra,Office Supplies,Binders,36096,14790,8
+2023-01-27,East,Maharashtra,Technology,Accessories,34824,6064,7
+2023-01-28,West,Tamil Nadu,Technology,Chairs,46632,6312,1
+2023-01-29,West,Maharashtra,Furniture,Accessories,24364,-220,4
+2023-01-30,East,Delhi,Furniture,Binders,48329,-823,7
+2023-01-31,West,Maharashtra,Technology,Paper,31250,10169,7
+2023-02-01,West,Karnataka,Office Supplies,Phones,11076,1476,6
+2023-02-02,South,Karnataka,Furniture,Binders,17066,13988,8
+2023-02-03,West,Tamil Nadu,Furniture,Tables,7690,-2618,6
+2023-02-04,North,Delhi,Furniture,Accessories,23571,11915,3
+2023-02-05,West,Karnataka,Technology,Accessories,38833,7508,4
+2023-02-06,West,Karnataka,Technology,Paper,15869,-4366,3
+2023-02-07,East,Delhi,Technology,Tables,24535,6996,1
+2023-02-08,North,Maharashtra,Technology,Paper,2089,9162,5
+2023-02-09,West,Maharashtra,Office Supplies,Tables,25735,11386,1
+2023-02-10,West,Tamil Nadu,Office Supplies,Phones,659,9005,1
+2023-02-11,South,Maharashtra,Technology,Accessories,12645,3397,2
+2023-02-12,West,Delhi,Office Supplies,Accessories,15873,7327,4
+2023-02-13,West,Karnataka,Furniture,Phones,32421,9394,6
+2023-02-14,South,Maharashtra,Furniture,Chairs,39823,-2110,8
+2023-02-15,East,Tamil Nadu,Furniture,Paper,16737,5858,3
+2023-02-16,West,Maharashtra,Technology,Phones,42471,3026,1
+2023-02-17,South,Delhi,Furniture,Paper,8744,-1694,3
+2023-02-18,North,Tamil Nadu,Office Supplies,Binders,15243,-4103,3
+2023-02-19,East,Maharashtra,Technology,Accessories,32066,4277,5
+2023-02-20,North,Tamil Nadu,Office Supplies,Paper,46601,4471,4
+2023-02-21,North,Delhi,Furniture,Tables,46609,9896,4
+2023-02-22,South,Karnataka,Furniture,Paper,19191,10240,9
+2023-02-23,West,Delhi,Furniture,Binders,34496,9683,7
+2023-02-24,South,Delhi,Technology,Accessories,6090,-4330,4
+2023-02-25,South,Delhi,Office Supplies,Phones,6085,12889,3
+2023-02-26,South,Delhi,Technology,Binders,9727,6767,6
+2023-02-27,South,Karnataka,Technology,Accessories,28778,8006,3
+2023-02-28,East,Karnataka,Furniture,Paper,39314,10768,6
+2023-03-01,West,Tamil Nadu,Technology,Chairs,12737,11633,9
+2023-03-02,North,Maharashtra,Technology,Chairs,16149,-3108,6
+2023-03-03,North,Karnataka,Furniture,Tables,38213,-1561,4
+2023-03-04,West,Karnataka,Technology,Accessories,8427,-2146,5
+2023-03-05,North,Maharashtra,Furniture,Chairs,45909,6577,6
+2023-03-06,West,Karnataka,Furniture,Phones,49266,6763,3
+2023-03-07,North,Delhi,Furniture,Accessories,46654,6618,8
+2023-03-08,South,Delhi,Furniture,Phones,7516,3235,4
+2023-03-09,North,Maharashtra,Technology,Phones,14527,14996,8
+2023-03-10,West,Tamil Nadu,Furniture,Chairs,49188,-2382,3
+2023-03-11,West,Tamil Nadu,Furniture,Accessories,24642,-1837,7
+2023-03-12,West,Maharashtra,Technology,Paper,47020,-2058,9
+2023-03-13,West,Maharashtra,Technology,Binders,24045,-3075,4
+2023-03-14,West,Delhi,Office Supplies,Chairs,32397,-2028,8
+2023-03-15,East,Tamil Nadu,Technology,Chairs,3667,6705,3
+2023-03-16,East,Karnataka,Technology,Paper,45257,5640,7
+2023-03-17,North,Delhi,Office Supplies,Accessories,27417,5966,3
+2023-03-18,West,Maharashtra,Technology,Accessories,23236,12374,7
+2023-03-19,North,Tamil Nadu,Technology,Phones,28490,6138,6
+2023-03-20,West,Karnataka,Technology,Paper,14587,13196,2
+2023-03-21,West,Karnataka,Technology,Paper,22940,10935,3
+2023-03-22,East,Delhi,Office Supplies,Accessories,35705,8145,6
+2023-03-23,East,Tamil Nadu,Technology,Phones,15775,-4511,4
+2023-03-24,South,Tamil Nadu,Technology,Chairs,5776,6748,6
+2023-03-25,East,Maharashtra,Office Supplies,Tables,42127,14275,1
+2023-03-26,South,Tamil Nadu,Furniture,Binders,41086,-1484,1
+2023-03-27,South,Tamil Nadu,Office Supplies,Chairs,37996,14724,3
+2023-03-28,South,Delhi,Furniture,Accessories,19508,1410,8
+2023-03-29,South,Tamil Nadu,Office Supplies,Binders,6238,-4947,8
+2023-03-30,South,Karnataka,Office Supplies,Tables,32902,13959,4
+2023-03-31,North,Delhi,Technology,Tables,6293,11999,6
+2023-04-01,East,Delhi,Furniture,Phones,37791,944,8
+2023-04-02,South,Maharashtra,Technology,Binders,6071,2404,7
+2023-04-03,West,Tamil Nadu,Furniture,Phones,31831,-4046,7
+2023-04-04,East,Maharashtra,Office Supplies,Chairs,16709,5625,4
+2023-04-05,East,Karnataka,Office Supplies,Paper,48514,-3371,9
+2023-04-06,South,Delhi,Furniture,Paper,25894,5973,6
+2023-04-07,North,Delhi,Technology,Paper,43648,1859,3
+2023-04-08,South,Delhi,Technology,Binders,26182,3841,5
+2023-04-09,North,Karnataka,Technology,Paper,2724,5539,5
+2023-04-10,West,Karnataka,Technology,Chairs,41657,7682,5
+2023-04-11,East,Maharashtra,Office Supplies,Phones,49195,-1722,8
+2023-04-12,West,Maharashtra,Office Supplies,Binders,44952,13945,9
+2023-04-13,North,Maharashtra,Office Supplies,Phones,43908,1539,9
+2023-04-14,North,Tamil Nadu,Office Supplies,Binders,32941,11754,6
+2023-04-15,West,Delhi,Office Supplies,Phones,41930,-4143,6
+2023-04-16,North,Delhi,Technology,Tables,39629,-114,9
+2023-04-17,West,Maharashtra,Technology,Phones,35216,7945,4
+2023-04-18,East,Delhi,Technology,Paper,45359,2485,6
+2023-04-19,West,Maharashtra,Technology,Tables,27086,8680,4
+2023-04-20,East,Tamil Nadu,Office Supplies,Phones,45260,11767,1
+2023-04-21,West,Tamil Nadu,Office Supplies,Binders,23978,9397,7
+2023-04-22,North,Karnataka,Office Supplies,Binders,6818,5744,6
+2023-04-23,West,Tamil Nadu,Furniture,Binders,29194,-666,9
+2023-04-24,North,Maharashtra,Technology,Accessories,20680,14109,7
+2023-04-25,West,Tamil Nadu,Technology,Chairs,12680,7226,7
+2023-04-26,West,Karnataka,Office Supplies,Binders,33502,8440,2
+2023-04-27,South,Delhi,Technology,Tables,15872,10020,9
+2023-04-28,North,Maharashtra,Technology,Binders,30296,-749,9
+2023-04-29,South,Delhi,Office Supplies,Accessories,24927,7180,6
+2023-04-30,North,Karnataka,Furniture,Paper,33790,11140,3
+2023-05-01,South,Karnataka,Furniture,Tables,28599,-4078,1
+2023-05-02,East,Karnataka,Furniture,Accessories,45986,14299,4
+2023-05-03,West,Delhi,Office Supplies,Paper,10321,2957,3
+2023-05-04,North,Delhi,Technology,Tables,6332,14430,1
+2023-05-05,North,Delhi,Office Supplies,Phones,13320,10796,3
+2023-05-06,West,Delhi,Office Supplies,Chairs,16711,-3770,4
+2023-05-07,North,Karnataka,Technology,Chairs,40390,5627,8
+2023-05-08,North,Karnataka,Furniture,Accessories,6342,5006,9
+2023-05-09,South,Maharashtra,Furniture,Paper,1816,-67,3
+2023-05-10,North,Maharashtra,Office Supplies,Chairs,46468,9295,6
+2023-05-11,East,Delhi,Furniture,Paper,18008,11377,5
+2023-05-12,East,Tamil Nadu,Office Supplies,Paper,22505,-4797,6
+2023-05-13,West,Tamil Nadu,Office Supplies,Accessories,15706,11544,4
+2023-05-14,North,Karnataka,Technology,Accessories,19471,10899,6
+2023-05-15,West,Karnataka,Technology,Accessories,26099,-1252,7
+2023-05-16,East,Karnataka,Technology,Chairs,22556,1718,9
+2023-05-17,North,Maharashtra,Office Supplies,Accessories,1878,13965,7
+2023-05-18,North,Maharashtra,Technology,Chairs,2019,-3907,6
+2023-05-19,West,Karnataka,Furniture,Accessories,22661,10228,1
+2023-05-20,East,Karnataka,Furniture,Binders,41203,11034,2
+2023-05-21,North,Karnataka,Office Supplies,Paper,39361,710,1
+2023-05-22,West,Tamil Nadu,Office Supplies,Accessories,5855,4732,9
+2023-05-23,East,Maharashtra,Technology,Tables,9583,14259,9
+2023-05-24,West,Tamil Nadu,Office Supplies,Paper,38842,-1809,7
+2023-05-25,South,Tamil Nadu,Office Supplies,Paper,20956,13221,2
+2023-05-26,North,Karnataka,Furniture,Accessories,13824,-4311,6
+2023-05-27,South,Karnataka,Furniture,Phones,2757,-2897,4
+2023-05-28,East,Delhi,Technology,Accessories,27864,-4635,1
+2023-05-29,South,Delhi,Office Supplies,Paper,25472,9010,1
+2023-05-30,South,Tamil Nadu,Office Supplies,Tables,46679,6767,5
+2023-05-31,East,Maharashtra,Furniture,Paper,27154,11103,2
+2023-06-01,West,Karnataka,Office Supplies,Tables,15733,7742,4
+2023-06-02,South,Karnataka,Furniture,Chairs,16387,7391,1
+2023-06-03,West,Tamil Nadu,Technology,Binders,29820,-828,4
+2023-06-04,South,Delhi,Furniture,Paper,21308,10623,6
+2023-06-05,West,Maharashtra,Office Supplies,Accessories,30654,-2622,4
+2023-06-06,East,Delhi,Technology,Chairs,35273,12589,1
+2023-06-07,South,Delhi,Furniture,Binders,28247,7031,7
+2023-06-08,East,Delhi,Furniture,Accessories,11360,669,2
+2023-06-09,South,Delhi,Technology,Phones,43338,-2265,9
+2023-06-10,East,Karnataka,Technology,Accessories,42656,4867,3
+2023-06-11,East,Karnataka,Furniture,Tables,18656,3490,8
+2023-06-12,South,Delhi,Office Supplies,Tables,20860,-4044,8
+2023-06-13,South,Maharashtra,Furniture,Phones,18635,4306,3
+2023-06-14,South,Tamil Nadu,Technology,Chairs,25851,1623,4
+2023-06-15,North,Maharashtra,Furniture,Binders,30999,9908,2
+2023-06-16,West,Maharashtra,Technology,Accessories,47877,12858,4
+2023-06-17,North,Maharashtra,Technology,Tables,24054,-540,9
+2023-06-18,North,Delhi,Office Supplies,Chairs,49631,8986,2
+2023-06-19,East,Karnataka,Technology,Phones,20104,7638,3
+2023-06-20,South,Maharashtra,Technology,Paper,17423,14212,4
+2023-06-21,West,Delhi,Office Supplies,Tables,48091,-2150,5
+2023-06-22,East,Maharashtra,Technology,Phones,9047,8299,1
+2023-06-23,North,Maharashtra,Office Supplies,Accessories,44783,5698,7
+2023-06-24,South,Delhi,Office Supplies,Binders,33502,14348,7
+2023-06-25,East,Karnataka,Technology,Tables,15062,-406,9
+2023-06-26,South,Karnataka,Technology,Tables,7980,9282,4
+2023-06-27,East,Tamil Nadu,Furniture,Accessories,27172,11285,6
+2023-06-28,South,Delhi,Office Supplies,Paper,4713,9334,2
+2023-06-29,North,Tamil Nadu,Furniture,Chairs,10793,1644,4
+2023-06-30,West,Tamil Nadu,Technology,Binders,34941,-2150,2
+2023-07-01,North,Tamil Nadu,Furniture,Tables,2600,9933,5
+2023-07-02,West,Karnataka,Office Supplies,Binders,45117,-4835,7
+2023-07-03,South,Delhi,Furniture,Tables,28672,5701,1
+2023-07-04,East,Tamil Nadu,Office Supplies,Binders,20632,-4081,7
+2023-07-05,North,Delhi,Technology,Phones,18699,3305,6
+2023-07-06,West,Delhi,Technology,Tables,37109,14888,6
+2023-07-07,North,Karnataka,Office Supplies,Binders,43465,12375,8
+2023-07-08,West,Tamil Nadu,Technology,Chairs,8516,10715,8
+2023-07-09,North,Tamil Nadu,Technology,Phones,40279,-1161,6
+2023-07-10,West,Delhi,Technology,Phones,37761,12642,3
+2023-07-11,West,Maharashtra,Technology,Chairs,32381,6618,5
+2023-07-12,South,Karnataka,Office Supplies,Binders,17558,8519,2
+2023-07-13,West,Karnataka,Furniture,Accessories,24972,5776,5
+2023-07-14,South,Karnataka,Furniture,Chairs,41846,-4933,9
+2023-07-15,West,Karnataka,Technology,Binders,35426,4788,1
+2023-07-16,East,Tamil Nadu,Furniture,Chairs,35332,660,5
+2023-07-17,East,Tamil Nadu,Furniture,Chairs,36521,-522,6
+2023-07-18,East,Maharashtra,Technology,Tables,24587,3210,7
+2023-07-19,West,Karnataka,Technology,Binders,13328,5922,9
+2023-07-20,South,Karnataka,Furniture,Accessories,31628,-1479,6
+2023-07-21,South,Delhi,Office Supplies,Tables,1901,-4428,5
+2023-07-22,West,Tamil Nadu,Technology,Chairs,20143,2082,7
+2023-07-23,East,Karnataka,Office Supplies,Paper,15693,395,1
+2023-07-24,East,Maharashtra,Furniture,Chairs,27353,10407,5
+2023-07-25,South,Maharashtra,Technology,Chairs,45364,13642,2
+2023-07-26,East,Tamil Nadu,Office Supplies,Binders,20807,6094,4
+2023-07-27,North,Maharashtra,Technology,Binders,37482,-4350,7
+2023-07-28,South,Maharashtra,Furniture,Tables,20111,741,5
+2023-07-29,East,Tamil Nadu,Office Supplies,Accessories,44291,8281,6
+2023-07-30,South,Karnataka,Furniture,Tables,12450,1838,2
+2023-07-31,North,Karnataka,Furniture,Phones,11204,13971,3
+2023-08-01,South,Maharashtra,Technology,Chairs,43611,-1738,7
+2023-08-02,South,Maharashtra,Office Supplies,Paper,12367,12722,2
+2023-08-03,South,Karnataka,Furniture,Chairs,3245,-4,6
+2023-08-04,South,Tamil Nadu,Furniture,Chairs,4366,6826,5
+2023-08-05,North,Maharashtra,Office Supplies,Tables,32745,-2173,1
+2023-08-06,West,Delhi,Furniture,Paper,45224,9211,4
+2023-08-07,South,Tamil Nadu,Furniture,Paper,6318,232,2
+2023-08-08,South,Maharashtra,Office Supplies,Paper,49361,-2783,4
+2023-08-09,East,Maharashtra,Office Supplies,Tables,30616,14923,1
+2023-08-10,South,Delhi,Office Supplies,Chairs,15993,9232,2
+2023-08-11,East,Delhi,Office Supplies,Tables,28538,9026,8
+2023-08-12,West,Karnataka,Technology,Binders,20947,14345,6
+2023-08-13,North,Tamil Nadu,Office Supplies,Binders,30931,14610,2
+2023-08-14,North,Tamil Nadu,Technology,Tables,18408,8878,6
+2023-08-15,West,Karnataka,Technology,Paper,29836,1837,9
+2023-08-16,North,Tamil Nadu,Technology,Chairs,41492,2031,7
+2023-08-17,West,Tamil Nadu,Furniture,Tables,4525,9806,9
+2023-08-18,West,Tamil Nadu,Technology,Tables,20593,-1284,5
+2023-08-19,West,Tamil Nadu,Technology,Tables,6655,-1586,7
+2023-08-20,North,Tamil Nadu,Furniture,Phones,47107,12832,7
+2023-08-21,East,Delhi,Furniture,Binders,33987,-4430,3
+2023-08-22,West,Tamil Nadu,Furniture,Paper,48158,14288,7
+2023-08-23,South,Delhi,Office Supplies,Accessories,21463,8288,1
+2023-08-24,North,Tamil Nadu,Furniture,Paper,21436,13889,9
+2023-08-25,West,Karnataka,Furniture,Accessories,4926,-4083,6
+2023-08-26,West,Maharashtra,Technology,Phones,23803,5066,5
+2023-08-27,South,Delhi,Furniture,Tables,45780,1982,7
+2023-08-28,East,Tamil Nadu,Office Supplies,Phones,28106,1336,5
+2023-08-29,East,Karnataka,Furniture,Phones,48332,13062,5
+2023-08-30,East,Maharashtra,Office Supplies,Chairs,28651,11999,7
+2023-08-31,West,Delhi,Furniture,Binders,14267,4941,7
+2023-09-01,West,Maharashtra,Furniture,Accessories,11808,7380,3
+2023-09-02,West,Karnataka,Furniture,Tables,44745,14889,3
+2023-09-03,North,Delhi,Furniture,Accessories,46171,6667,3
+2023-09-04,South,Maharashtra,Office Supplies,Paper,25270,-471,6
+2023-09-05,West,Tamil Nadu,Office Supplies,Accessories,29072,12519,6
+2023-09-06,South,Delhi,Technology,Paper,41948,7192,3
+2023-09-07,South,Maharashtra,Office Supplies,Binders,2704,3566,3
+2023-09-08,East,Karnataka,Furniture,Paper,27733,2226,8
+2023-09-09,North,Karnataka,Technology,Accessories,22229,162,8
+2023-09-10,West,Delhi,Technology,Accessories,31631,11590,7
+2023-09-11,East,Maharashtra,Technology,Paper,34370,-3681,4
+2023-09-12,East,Delhi,Furniture,Phones,38511,-3859,4
+2023-09-13,West,Delhi,Office Supplies,Binders,39882,-373,3
+2023-09-14,South,Maharashtra,Furniture,Chairs,49567,9501,5
+2023-09-15,East,Maharashtra,Technology,Tables,41975,-2310,3
+2023-09-16,South,Tamil Nadu,Furniture,Accessories,47181,2323,8
+2023-09-17,North,Maharashtra,Furniture,Tables,22107,-1745,7
+2023-09-18,South,Karnataka,Office Supplies,Chairs,25468,213,3
+2023-09-19,North,Delhi,Office Supplies,Tables,33898,-892,9
+2023-09-20,South,Delhi,Technology,Chairs,12408,14404,5
+2023-09-21,East,Karnataka,Furniture,Paper,26923,13241,9
+2023-09-22,East,Maharashtra,Furniture,Phones,44115,14173,7
+2023-09-23,North,Karnataka,Office Supplies,Accessories,9671,4802,7
+2023-09-24,West,Karnataka,Furniture,Chairs,13221,6413,6
+2023-09-25,North,Tamil Nadu,Furniture,Tables,49929,9995,2
+2023-09-26,North,Karnataka,Furniture,Accessories,17116,7583,9
+2023-09-27,South,Delhi,Office Supplies,Phones,43012,21,6
+2023-09-28,South,Karnataka,Technology,Paper,38958,13771,8
+2023-09-29,North,Delhi,Technology,Accessories,46669,1582,1
+2023-09-30,East,Delhi,Furniture,Chairs,8159,8455,5
+2023-10-01,South,Delhi,Technology,Phones,43869,8117,1
+2023-10-02,West,Maharashtra,Office Supplies,Tables,12204,13950,8
+2023-10-03,South,Tamil Nadu,Office Supplies,Phones,33293,12359,8
+2023-10-04,South,Delhi,Technology,Phones,48652,-3738,1
+2023-10-05,West,Delhi,Technology,Binders,46973,2382,9
+2023-10-06,North,Maharashtra,Furniture,Phones,31726,-1673,2
+2023-10-07,West,Delhi,Technology,Phones,24352,13643,9
+2023-10-08,North,Karnataka,Furniture,Accessories,32582,5020,1
+2023-10-09,North,Karnataka,Furniture,Tables,23294,12641,9
+2023-10-10,North,Tamil Nadu,Office Supplies,Accessories,41920,11848,4
+2023-10-11,West,Delhi,Office Supplies,Accessories,13879,9062,9
+2023-10-12,North,Maharashtra,Office Supplies,Chairs,7506,14678,7
+2023-10-13,East,Karnataka,Office Supplies,Accessories,9182,1774,6
+2023-10-14,West,Maharashtra,Technology,Binders,34340,10160,5
+2023-10-15,East,Maharashtra,Office Supplies,Binders,32930,-3770,9
+2023-10-16,North,Karnataka,Technology,Chairs,23591,4076,2
+2023-10-17,South,Maharashtra,Office Supplies,Paper,33483,-1195,2
+2023-10-18,North,Karnataka,Technology,Tables,24489,9715,9
+2023-10-19,East,Maharashtra,Furniture,Tables,10415,750,3
+2023-10-20,East,Karnataka,Technology,Accessories,43052,10627,8
+2023-10-21,West,Delhi,Technology,Accessories,19490,8232,9
+2023-10-22,South,Tamil Nadu,Office Supplies,Paper,25234,-1865,8
+2023-10-23,West,Karnataka,Technology,Accessories,15324,1953,4
+2023-10-24,East,Karnataka,Furniture,Tables,36581,-3454,1
+2023-10-25,North,Tamil Nadu,Furniture,Phones,11533,10457,4
+2023-10-26,South,Karnataka,Office Supplies,Binders,43236,12478,9
+2023-10-27,North,Karnataka,Furniture,Phones,16741,-2589,2
+2023-10-28,North,Maharashtra,Technology,Phones,6439,14001,3
+2023-10-29,South,Tamil Nadu,Furniture,Tables,47964,9113,8
+2023-10-30,West,Delhi,Office Supplies,Phones,48062,-855,6
+2023-10-31,North,Karnataka,Technology,Paper,35563,-2225,8
+2023-11-01,East,Tamil Nadu,Office Supplies,Chairs,34964,8193,7
+2023-11-02,North,Maharashtra,Technology,Accessories,11685,7851,5
+2023-11-03,South,Delhi,Furniture,Chairs,27545,8070,9
+2023-11-04,South,Tamil Nadu,Office Supplies,Binders,45269,14539,4
+2023-11-05,South,Delhi,Office Supplies,Accessories,47618,-1030,6
+2023-11-06,West,Delhi,Technology,Phones,19667,9119,2
+2023-11-07,North,Delhi,Office Supplies,Binders,36912,-669,2
+2023-11-08,West,Karnataka,Technology,Accessories,22125,5295,2
+2023-11-09,West,Karnataka,Technology,Paper,39688,-3058,7
+2023-11-10,South,Maharashtra,Technology,Paper,27576,11575,2
+2023-11-11,South,Maharashtra,Technology,Paper,45105,8404,2
+2023-11-12,West,Tamil Nadu,Furniture,Paper,19529,-4139,9
+2023-11-13,North,Maharashtra,Technology,Phones,23473,4275,7
+2023-11-14,East,Delhi,Office Supplies,Chairs,39621,12033,3
+2023-11-15,West,Delhi,Furniture,Accessories,31933,-866,3
+2023-11-16,North,Karnataka,Office Supplies,Phones,43809,6803,7
+2023-11-17,South,Delhi,Furniture,Paper,2432,10408,5
+2023-11-18,South,Tamil Nadu,Technology,Chairs,44754,12420,6
+2023-11-19,North,Delhi,Furniture,Binders,2257,11351,8
+2023-11-20,East,Delhi,Furniture,Binders,31222,-869,9
+2023-11-21,South,Tamil Nadu,Office Supplies,Binders,38353,13532,1
+2023-11-22,South,Maharashtra,Office Supplies,Paper,38905,7057,3
+2023-11-23,South,Maharashtra,Technology,Binders,1616,6349,7
+2023-11-24,North,Tamil Nadu,Furniture,Tables,44027,6486,6
+2023-11-25,West,Karnataka,Furniture,Accessories,12191,457,7
+2023-11-26,South,Delhi,Furniture,Accessories,992,1079,8
+2023-11-27,West,Tamil Nadu,Technology,Paper,28382,7453,6
+2023-11-28,East,Delhi,Technology,Tables,9311,13814,3
+2023-11-29,South,Karnataka,Technology,Phones,28308,13263,2
+2023-11-30,South,Delhi,Technology,Phones,24772,7158,7
+2023-12-01,East,Tamil Nadu,Technology,Binders,28899,10735,1
+2023-12-02,South,Delhi,Office Supplies,Chairs,6974,10830,3
+2023-12-03,West,Maharashtra,Furniture,Phones,27456,10125,4
+2023-12-04,North,Karnataka,Furniture,Chairs,47653,6905,1
+2023-12-05,West,Karnataka,Furniture,Accessories,43006,7298,5
+2023-12-06,North,Karnataka,Furniture,Chairs,14479,-2989,3
+2023-12-07,North,Tamil Nadu,Furniture,Accessories,45023,-1627,2
+2023-12-08,West,Karnataka,Furniture,Tables,43065,5335,3
+2023-12-09,West,Maharashtra,Furniture,Tables,28828,5692,8
+2023-12-10,West,Tamil Nadu,Furniture,Paper,47875,9527,6
+2023-12-11,West,Maharashtra,Office Supplies,Paper,13367,7773,7
+2023-12-12,East,Delhi,Furniture,Binders,26351,-3711,6
+2023-12-13,South,Delhi,Office Supplies,Phones,31779,-3553,6
+2023-12-14,North,Delhi,Technology,Binders,31027,14583,3
+2023-12-15,West,Delhi,Furniture,Accessories,8366,14567,8
+2023-12-16,West,Maharashtra,Technology,Binders,15949,9139,7
+2023-12-17,West,Tamil Nadu,Technology,Chairs,11185,8757,7
+2023-12-18,East,Tamil Nadu,Technology,Accessories,24044,462,6
+2023-12-19,West,Karnataka,Office Supplies,Paper,5951,14600,5
+2023-12-20,West,Maharashtra,Technology,Tables,22142,14520,8
+2023-12-21,West,Delhi,Technology,Paper,41816,14702,5
+2023-12-22,South,Maharashtra,Technology,Phones,40454,14166,9
+2023-12-23,East,Karnataka,Furniture,Accessories,39370,2657,9
+2023-12-24,West,Karnataka,Furniture,Accessories,31530,-80,1
+2023-12-25,North,Maharashtra,Office Supplies,Chairs,31373,5345,6
+2023-12-26,North,Maharashtra,Office Supplies,Phones,1119,3417,7
+2023-12-27,North,Maharashtra,Furniture,Tables,34150,12160,3
+2023-12-28,East,Tamil Nadu,Office Supplies,Accessories,25872,208,7
+2023-12-29,East,Delhi,Furniture,Accessories,4142,-4313,7
+2023-12-30,North,Maharashtra,Technology,Chairs,28501,11913,2
+2023-12-31,West,Maharashtra,Technology,Binders,34564,8223,7
+2024-01-01,East,Maharashtra,Office Supplies,Tables,29790,3080,1
+2024-01-02,North,Karnataka,Furniture,Paper,14622,13537,5
+2024-01-03,North,Karnataka,Furniture,Phones,25320,4486,9
+2024-01-04,West,Tamil Nadu,Office Supplies,Accessories,3395,1094,7
+2024-01-05,South,Delhi,Furniture,Accessories,5866,2692,7
+2024-01-06,East,Tamil Nadu,Technology,Paper,9211,6088,2
+2024-01-07,West,Delhi,Office Supplies,Tables,20096,-1897,8
+2024-01-08,North,Karnataka,Office Supplies,Binders,19293,-2560,3
+2024-01-09,North,Karnataka,Furniture,Accessories,8699,2124,8
+2024-01-10,West,Karnataka,Office Supplies,Tables,11217,12228,3
+2024-01-11,East,Tamil Nadu,Furniture,Paper,36691,9031,7
+2024-01-12,South,Maharashtra,Furniture,Chairs,10711,9536,2
+2024-01-13,South,Maharashtra,Furniture,Binders,46050,-4554,4
+2024-01-14,North,Karnataka,Furniture,Phones,23860,-1085,6
+2024-01-15,East,Maharashtra,Furniture,Accessories,22042,10787,9
+2024-01-16,South,Maharashtra,Office Supplies,Tables,31812,14493,5
+2024-01-17,East,Tamil Nadu,Technology,Chairs,45742,12618,9
+2024-01-18,East,Delhi,Technology,Phones,36935,1587,5
+2024-01-19,North,Karnataka,Office Supplies,Tables,28747,-4774,8
+2024-01-20,South,Karnataka,Office Supplies,Tables,22857,6151,1
+2024-01-21,West,Tamil Nadu,Technology,Phones,41545,558,7
+2024-01-22,North,Tamil Nadu,Technology,Chairs,28191,6971,4
+2024-01-23,South,Maharashtra,Technology,Paper,12924,-4814,5
+2024-01-24,South,Karnataka,Technology,Chairs,19352,9680,6
+2024-01-25,South,Delhi,Technology,Binders,23101,9559,5
+2024-01-26,South,Tamil Nadu,Furniture,Accessories,18520,6069,1
+2024-01-27,South,Delhi,Office Supplies,Phones,8655,-2465,9
+2024-01-28,East,Delhi,Furniture,Paper,4083,-3068,2
+2024-01-29,North,Karnataka,Technology,Phones,16015,-2968,9
+2024-01-30,East,Karnataka,Technology,Phones,37277,-3748,2
+2024-01-31,West,Tamil Nadu,Technology,Chairs,20210,509,9
+2024-02-01,South,Karnataka,Furniture,Accessories,43678,74,6
+2024-02-02,North,Karnataka,Furniture,Binders,25032,8900,9
+2024-02-03,South,Karnataka,Technology,Tables,19101,9523,6
+2024-02-04,North,Delhi,Furniture,Tables,5467,-3119,6
+2024-02-05,East,Tamil Nadu,Furniture,Phones,19253,-4731,2
+2024-02-06,North,Maharashtra,Technology,Accessories,20522,-3370,8
+2024-02-07,West,Delhi,Furniture,Paper,43963,12958,3
+2024-02-08,West,Karnataka,Office Supplies,Chairs,9635,8383,7
+2024-02-09,North,Delhi,Office Supplies,Accessories,6222,11152,5
+2024-02-10,North,Karnataka,Office Supplies,Accessories,27913,6084,3
+2024-02-11,North,Karnataka,Office Supplies,Chairs,27736,-3305,1
+2024-02-12,North,Delhi,Technology,Phones,16014,14642,8
+2024-02-13,West,Tamil Nadu,Technology,Accessories,44396,9821,3
+2024-02-14,South,Karnataka,Technology,Tables,37712,-1738,2
+2024-02-15,North,Tamil Nadu,Office Supplies,Chairs,40886,-3555,1
+2024-02-16,North,Maharashtra,Office Supplies,Paper,20831,11436,4
+2024-02-17,West,Karnataka,Furniture,Binders,18560,4949,8
+2024-02-18,West,Tamil Nadu,Furniture,Phones,1696,13050,3
+2024-02-19,East,Tamil Nadu,Office Supplies,Chairs,12797,1901,1
+2024-02-20,North,Maharashtra,Office Supplies,Binders,3287,14169,4
+2024-02-21,East,Tamil Nadu,Office Supplies,Binders,24316,-4281,9
+2024-02-22,West,Tamil Nadu,Office Supplies,Paper,41195,3597,1
+2024-02-23,West,Maharashtra,Furniture,Accessories,20202,1855,2
+2024-02-24,South,Karnataka,Office Supplies,Paper,25742,13678,9
+2024-02-25,North,Tamil Nadu,Furniture,Accessories,2676,3263,2
+2024-02-26,East,Tamil Nadu,Office Supplies,Accessories,20627,9520,3
+2024-02-27,West,Tamil Nadu,Office Supplies,Chairs,42060,6874,7
+2024-02-28,West,Delhi,Office Supplies,Chairs,27728,9079,3
+2024-02-29,East,Maharashtra,Furniture,Phones,20708,12082,9
+2024-03-01,South,Delhi,Furniture,Accessories,28982,2243,6
+2024-03-02,West,Maharashtra,Technology,Binders,9671,4018,3
+2024-03-03,North,Karnataka,Office Supplies,Tables,35719,11732,9
+2024-03-04,West,Karnataka,Technology,Phones,33896,7100,1
+2024-03-05,North,Tamil Nadu,Technology,Chairs,43089,11691,3
+2024-03-06,East,Maharashtra,Furniture,Paper,41046,14800,1
+2024-03-07,North,Karnataka,Furniture,Phones,4196,-180,2
+2024-03-08,East,Maharashtra,Technology,Phones,20558,6001,8
+2024-03-09,North,Karnataka,Office Supplies,Phones,20813,8907,7
+2024-03-10,East,Delhi,Furniture,Phones,19649,14942,2
+2024-03-11,North,Karnataka,Office Supplies,Tables,46240,6669,2
+2024-03-12,South,Delhi,Office Supplies,Paper,41575,10916,9
+2024-03-13,North,Karnataka,Technology,Paper,5456,5878,6
+2024-03-14,North,Tamil Nadu,Technology,Paper,10695,-2015,5
+2024-03-15,South,Delhi,Technology,Accessories,17576,3112,6
+2024-03-16,West,Karnataka,Technology,Binders,1605,3467,9
+2024-03-17,West,Tamil Nadu,Furniture,Paper,15917,13931,7
+2024-03-18,North,Delhi,Furniture,Phones,25229,-4664,9
+2024-03-19,South,Tamil Nadu,Technology,Phones,47456,5165,4
+2024-03-20,North,Maharashtra,Furniture,Paper,30599,14363,2
+2024-03-21,East,Maharashtra,Technology,Paper,33098,7768,8
+2024-03-22,East,Delhi,Office Supplies,Phones,30461,-1032,4
+2024-03-23,North,Karnataka,Office Supplies,Accessories,13102,-4090,9
+2024-03-24,West,Delhi,Office Supplies,Chairs,9756,13380,4
+2024-03-25,West,Tamil Nadu,Technology,Chairs,21084,10632,8
+2024-03-26,North,Karnataka,Office Supplies,Paper,47480,11279,9
+2024-03-27,North,Maharashtra,Furniture,Tables,35181,-1871,9
+2024-03-28,East,Karnataka,Office Supplies,Paper,26292,447,4
+2024-03-29,West,Maharashtra,Office Supplies,Paper,22404,1129,1
+2024-03-30,North,Karnataka,Office Supplies,Chairs,43861,850,3
+2024-03-31,East,Karnataka,Furniture,Phones,35040,2446,9
+2024-04-01,West,Karnataka,Technology,Paper,27036,6949,4
+2024-04-02,South,Tamil Nadu,Furniture,Phones,19664,3519,5
+2024-04-03,East,Tamil Nadu,Technology,Phones,13496,-4686,7
+2024-04-04,West,Delhi,Technology,Tables,3371,6737,5
+2024-04-05,West,Delhi,Office Supplies,Phones,46502,-3866,4
+2024-04-06,East,Maharashtra,Technology,Chairs,23126,5938,2
+2024-04-07,South,Tamil Nadu,Furniture,Accessories,11021,10588,2
+2024-04-08,East,Maharashtra,Furniture,Accessories,43910,3347,4
+2024-04-09,West,Delhi,Technology,Binders,1632,592,9
+2024-04-10,North,Maharashtra,Office Supplies,Paper,33967,13108,8
+2024-04-11,North,Delhi,Office Supplies,Chairs,15034,14727,3
+2024-04-12,East,Tamil Nadu,Furniture,Phones,24354,12270,9
+2024-04-13,West,Karnataka,Office Supplies,Accessories,43498,5997,5
+2024-04-14,North,Tamil Nadu,Technology,Chairs,39565,-4279,3
+2024-04-15,West,Maharashtra,Technology,Accessories,46107,4104,5
+2024-04-16,East,Maharashtra,Furniture,Phones,8312,14741,4
+2024-04-17,North,Tamil Nadu,Technology,Accessories,5057,-4130,8
+2024-04-18,West,Tamil Nadu,Furniture,Paper,2679,1751,5
+2024-04-19,North,Delhi,Technology,Paper,44298,11881,8
+2024-04-20,East,Maharashtra,Furniture,Binders,9565,-3244,9
+2024-04-21,West,Maharashtra,Office Supplies,Binders,8775,-3883,4
+2024-04-22,North,Tamil Nadu,Technology,Accessories,48357,6601,7
+2024-04-23,East,Karnataka,Technology,Chairs,36448,-2172,2
+2024-04-24,North,Maharashtra,Furniture,Paper,21200,9996,6
+2024-04-25,North,Karnataka,Furniture,Chairs,39964,13031,8
+2024-04-26,South,Tamil Nadu,Technology,Chairs,42851,8878,7
+2024-04-27,South,Tamil Nadu,Furniture,Accessories,28294,1992,7
+2024-04-28,East,Delhi,Technology,Chairs,29283,8778,8
+2024-04-29,South,Maharashtra,Office Supplies,Paper,17498,1771,7
+2024-04-30,East,Karnataka,Furniture,Phones,14369,11526,5
+2024-05-01,South,Delhi,Technology,Binders,45025,14145,7
+2024-05-02,North,Maharashtra,Office Supplies,Phones,28652,-1565,3
+2024-05-03,East,Delhi,Office Supplies,Chairs,21454,1622,5
+2024-05-04,East,Tamil Nadu,Technology,Phones,32055,7852,7
+2024-05-05,North,Maharashtra,Furniture,Paper,17154,9806,9
+2024-05-06,East,Delhi,Technology,Paper,45526,5623,2
+2024-05-07,East,Delhi,Office Supplies,Chairs,35736,-3152,4
+2024-05-08,South,Karnataka,Technology,Accessories,47476,-2304,7
+2024-05-09,East,Delhi,Furniture,Phones,15542,-3283,1
+2024-05-10,West,Maharashtra,Office Supplies,Accessories,26466,14456,2
+2024-05-11,North,Maharashtra,Technology,Accessories,48907,4259,9
+2024-05-12,South,Karnataka,Furniture,Tables,44814,-2214,7
+2024-05-13,South,Maharashtra,Office Supplies,Chairs,45595,9154,7
+2024-05-14,West,Tamil Nadu,Furniture,Binders,14770,8409,6
+2024-05-15,North,Maharashtra,Office Supplies,Paper,31408,-1209,3
+2024-05-16,North,Maharashtra,Technology,Paper,16023,-1129,3
+2024-05-17,South,Delhi,Furniture,Chairs,47568,-3194,2
+2024-05-18,East,Delhi,Office Supplies,Binders,20491,12888,6
+2024-05-19,South,Maharashtra,Furniture,Paper,11275,14692,4
+2024-05-20,North,Karnataka,Furniture,Chairs,12765,8304,5
+2024-05-21,West,Delhi,Technology,Paper,19959,13074,3
+2024-05-22,South,Karnataka,Furniture,Accessories,17173,10549,6
+2024-05-23,North,Maharashtra,Office Supplies,Phones,27556,-1697,3
+2024-05-24,South,Maharashtra,Office Supplies,Phones,7114,14497,8
+2024-05-25,East,Tamil Nadu,Office Supplies,Paper,36520,11061,9
+2024-05-26,South,Delhi,Office Supplies,Tables,7915,10198,4
+2024-05-27,South,Maharashtra,Technology,Binders,23655,12888,9
+2024-05-28,North,Tamil Nadu,Furniture,Binders,49930,5655,7
+2024-05-29,North,Delhi,Technology,Binders,44384,3924,3
+2024-05-30,North,Maharashtra,Furniture,Accessories,17464,4940,7
+2024-05-31,South,Maharashtra,Furniture,Binders,38226,-1076,1
+2024-06-01,East,Delhi,Furniture,Phones,37544,4783,3
+2024-06-02,West,Delhi,Technology,Accessories,38044,-515,6
+2024-06-03,West,Delhi,Furniture,Chairs,32752,7629,4
+2024-06-04,North,Maharashtra,Technology,Binders,4332,8233,7
+2024-06-05,North,Maharashtra,Office Supplies,Binders,25775,7901,3
+2024-06-06,South,Tamil Nadu,Office Supplies,Chairs,15401,-4809,1
+2024-06-07,West,Karnataka,Furniture,Binders,38713,-83,9
+2024-06-08,North,Delhi,Technology,Chairs,34648,831,6
+2024-06-09,East,Maharashtra,Office Supplies,Accessories,43133,5160,8
+2024-06-10,East,Maharashtra,Technology,Phones,23418,8682,3
+2024-06-11,North,Delhi,Technology,Chairs,47194,7391,8
+2024-06-12,North,Karnataka,Furniture,Tables,20040,-3126,2
+2024-06-13,West,Delhi,Office Supplies,Chairs,12080,4062,4
+2024-06-14,West,Karnataka,Furniture,Binders,38902,-237,3
+2024-06-15,South,Maharashtra,Furniture,Accessories,39078,5234,1
+2024-06-16,West,Karnataka,Office Supplies,Paper,25417,4221,7
+2024-06-17,East,Tamil Nadu,Office Supplies,Accessories,22818,6410,2
+2024-06-18,East,Maharashtra,Technology,Paper,10679,9519,4
+2024-06-19,North,Tamil Nadu,Office Supplies,Chairs,12751,-3949,9
+2024-06-20,West,Delhi,Technology,Phones,46399,7225,6
+2024-06-21,South,Delhi,Technology,Tables,19993,4765,8
+2024-06-22,East,Delhi,Technology,Accessories,20966,6382,2
+2024-06-23,East,Karnataka,Office Supplies,Binders,30706,7580,7
+2024-06-24,South,Maharashtra,Furniture,Paper,45975,6989,6
+2024-06-25,South,Delhi,Technology,Binders,20124,6939,9
+2024-06-26,East,Delhi,Furniture,Phones,27064,13489,7
+2024-06-27,East,Maharashtra,Furniture,Paper,22912,-4693,1
+2024-06-28,South,Delhi,Office Supplies,Accessories,28490,-1641,8
+2024-06-29,East,Tamil Nadu,Furniture,Chairs,36017,-1824,3
+2024-06-30,North,Maharashtra,Furniture,Binders,13656,-3749,2
+2024-07-01,North,Maharashtra,Office Supplies,Phones,23564,366,3
+2024-07-02,South,Maharashtra,Technology,Accessories,26211,12901,6
+2024-07-03,West,Tamil Nadu,Furniture,Accessories,30606,1226,3
+2024-07-04,South,Maharashtra,Office Supplies,Accessories,17089,9330,5
+2024-07-05,South,Tamil Nadu,Furniture,Accessories,24236,-109,6
+2024-07-06,West,Maharashtra,Furniture,Paper,21475,-8,8
+2024-07-07,West,Karnataka,Technology,Accessories,36718,-3039,7
+2024-07-08,West,Delhi,Furniture,Binders,7714,7497,8
+2024-07-09,North,Karnataka,Office Supplies,Phones,31081,14247,3
+2024-07-10,East,Delhi,Furniture,Paper,20695,5848,4
+2024-07-11,North,Tamil Nadu,Technology,Accessories,45082,8255,6
+2024-07-12,East,Karnataka,Technology,Tables,27627,-433,7
+2024-07-13,North,Maharashtra,Office Supplies,Tables,5641,11079,9
+2024-07-14,East,Delhi,Technology,Phones,29384,1513,1
+2024-07-15,North,Delhi,Furniture,Chairs,25385,10235,8
+2024-07-16,West,Karnataka,Technology,Chairs,3208,6755,8
+2024-07-17,South,Tamil Nadu,Office Supplies,Paper,18875,6151,6
+2024-07-18,North,Karnataka,Technology,Paper,15588,11567,4
+2024-07-19,East,Tamil Nadu,Technology,Paper,45102,-1642,3
+2024-07-20,West,Tamil Nadu,Technology,Chairs,45546,4590,3
+2024-07-21,North,Delhi,Office Supplies,Tables,10514,5988,6
+2024-07-22,North,Karnataka,Technology,Chairs,3773,2678,8
+2024-07-23,West,Karnataka,Technology,Binders,47635,698,7
+2024-07-24,North,Tamil Nadu,Furniture,Accessories,37806,-3727,1
+2024-07-25,South,Karnataka,Office Supplies,Paper,31381,6241,6
+2024-07-26,North,Maharashtra,Technology,Tables,31986,12480,7
+2024-07-27,South,Maharashtra,Office Supplies,Phones,13041,4497,7
+2024-07-28,South,Karnataka,Technology,Phones,9212,4107,9
+2024-07-29,West,Karnataka,Technology,Accessories,9668,6273,5
+2024-07-30,North,Tamil Nadu,Technology,Tables,4051,3002,1
+2024-07-31,West,Maharashtra,Furniture,Chairs,12797,-753,2
+2024-08-01,North,Maharashtra,Furniture,Chairs,44233,4220,4
+2024-08-02,North,Delhi,Furniture,Binders,27628,14738,5
+2024-08-03,East,Tamil Nadu,Office Supplies,Binders,3332,5703,9
+2024-08-04,North,Delhi,Office Supplies,Chairs,28983,10472,1
+2024-08-05,West,Maharashtra,Furniture,Phones,22563,11654,3
+2024-08-06,South,Tamil Nadu,Office Supplies,Paper,23463,12570,5
+2024-08-07,North,Karnataka,Technology,Phones,13922,7392,3
+2024-08-08,East,Tamil Nadu,Technology,Binders,33420,6956,4
+2024-08-09,West,Karnataka,Technology,Accessories,11656,10641,3
+2024-08-10,North,Karnataka,Furniture,Chairs,11608,8998,4
+2024-08-11,West,Tamil Nadu,Office Supplies,Binders,32345,1305,1
+2024-08-12,East,Karnataka,Furniture,Binders,3300,13782,8
+2024-08-13,East,Delhi,Office Supplies,Paper,38578,7721,4
+2024-08-14,West,Maharashtra,Technology,Chairs,43212,1995,7
+2024-08-15,North,Karnataka,Furniture,Paper,3110,7427,2
+2024-08-16,South,Delhi,Office Supplies,Chairs,12567,8782,2
+2024-08-17,East,Karnataka,Office Supplies,Paper,34372,-2770,6
+2024-08-18,North,Maharashtra,Technology,Phones,11228,1511,2
+2024-08-19,North,Delhi,Furniture,Accessories,30066,11512,6
+2024-08-20,South,Maharashtra,Furniture,Accessories,30283,4461,2
+2024-08-21,East,Maharashtra,Furniture,Chairs,21083,-235,4
+2024-08-22,East,Delhi,Technology,Tables,20738,8272,7
+2024-08-23,North,Delhi,Furniture,Binders,7763,552,8
+2024-08-24,North,Delhi,Technology,Binders,2414,-4373,3
+2024-08-25,South,Tamil Nadu,Technology,Chairs,24249,6989,9
+2024-08-26,South,Delhi,Technology,Paper,19956,8780,2
+2024-08-27,East,Delhi,Office Supplies,Tables,26082,1589,8
+2024-08-28,West,Delhi,Furniture,Phones,906,-2956,8
+2024-08-29,East,Delhi,Furniture,Paper,14189,8171,4
+2024-08-30,North,Karnataka,Technology,Paper,33434,13725,1
+2024-08-31,East,Tamil Nadu,Technology,Chairs,33776,884,1
+2024-09-01,West,Maharashtra,Furniture,Chairs,36932,3185,2
+2024-09-02,South,Delhi,Technology,Binders,20373,-4751,9
+2024-09-03,West,Karnataka,Furniture,Chairs,13550,14309,2
+2024-09-04,West,Karnataka,Office Supplies,Chairs,1180,12358,2
+2024-09-05,West,Karnataka,Technology,Chairs,19408,4175,6
+2024-09-06,South,Maharashtra,Furniture,Binders,19004,11260,7
+2024-09-07,West,Delhi,Technology,Phones,22144,-2328,7
+2024-09-08,West,Tamil Nadu,Furniture,Phones,37625,2279,9
+2024-09-09,West,Tamil Nadu,Furniture,Chairs,1863,3662,6
+2024-09-10,North,Karnataka,Technology,Binders,42791,-3013,8
+2024-09-11,West,Maharashtra,Office Supplies,Phones,35560,11474,6
+2024-09-12,South,Maharashtra,Furniture,Paper,2038,7948,2
+2024-09-13,West,Maharashtra,Furniture,Phones,36676,8026,1
+2024-09-14,West,Tamil Nadu,Furniture,Phones,42020,-2227,5
+2024-09-15,South,Karnataka,Office Supplies,Binders,26175,8159,9
+2024-09-16,West,Delhi,Office Supplies,Paper,18787,4878,8
+2024-09-17,South,Tamil Nadu,Technology,Binders,674,5178,4
+2024-09-18,West,Karnataka,Office Supplies,Chairs,27232,5377,5
+2024-09-19,South,Karnataka,Technology,Accessories,35498,2347,5
+2024-09-20,West,Delhi,Technology,Phones,37555,-3992,6
+2024-09-21,West,Delhi,Office Supplies,Accessories,12612,-1217,3
+2024-09-22,North,Delhi,Technology,Binders,40374,-702,5
+2024-09-23,North,Maharashtra,Office Supplies,Binders,10189,-332,2
+2024-09-24,West,Delhi,Technology,Binders,45314,-2948,1
+2024-09-25,West,Karnataka,Office Supplies,Accessories,20055,-3284,1
+2024-09-26,East,Delhi,Office Supplies,Binders,34419,-4690,7
